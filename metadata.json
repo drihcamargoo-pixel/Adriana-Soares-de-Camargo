@@ -1,0 +1,6 @@
+{
+  "name": "Conecta Serviços",
+  "description": "Marketplace de serviços residenciais, reformas e manutenção conectando clientes e profissionais qualificados.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
